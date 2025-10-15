@@ -1,18 +1,5 @@
-# Welcome to your Lovable project
-
 ## Project info
-
-**URL**: https://lovable.dev/projects/28698bc3-238b-44ed-9a2a-bdb6c65daa6c
-
-## How can I edit this code?
-
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/28698bc3-238b-44ed-9a2a-bdb6c65daa6c) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
+This is an intelligent recruitment automation system that bridges the gap between employers (clients) and candidates through AI-driven matching and video-based profiling. The system goes beyond traditional CVs — it uses AI to evaluate skills, personality, and communication through short video pitches, enabling employers to make faster, more informed hiring decisions.
 
 **Use your preferred IDE**
 
@@ -60,9 +47,7 @@ This project is built with:
 - shadcn-ui
 - Tailwind CSS
 
-## How can I deploy this project?
 
-Simply open [Lovable](https://lovable.dev/projects/28698bc3-238b-44ed-9a2a-bdb6c65daa6c) and click on Share -> Publish.
 
 ## Can I connect a custom domain to my Lovable project?
 
